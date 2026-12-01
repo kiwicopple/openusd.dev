@@ -880,5 +880,26 @@
     "title": "Stripe machine payments: protocol, network and currency availability",
     "publishedAt": null,
     "reviewedAt": "2026-11-16"
+  },
+  {
+    "id": "os-partners-nov25",
+    "url": "https://joinopenstandard.com/partners",
+    "title": "Open Standard: Network partners",
+    "publishedAt": null,
+    "reviewedAt": "2026-11-30"
+  },
+  {
+    "id": "os-ondo-usdy",
+    "url": "https://joinopenstandard.com/customers/ondo",
+    "title": "Open Standard: Ondo uses OUSD for USDY on Tempo",
+    "publishedAt": "2026-11-23",
+    "reviewedAt": "2026-11-30"
+  },
+  {
+    "id": "os-ramp-accounts",
+    "url": "https://joinopenstandard.com/customers/ramp",
+    "title": "Open Standard: Ramp Stablecoin Accounts use OUSD",
+    "publishedAt": "2026-11-12",
+    "reviewedAt": "2026-11-30"
   }
 ]
