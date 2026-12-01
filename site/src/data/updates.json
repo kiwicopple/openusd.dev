@@ -168,5 +168,25 @@
     "description": "Added Stripe’s protocol-specific currency matrix to distinguish its agent-payment documentation from verified OUSD acceptance. Updated Bridge’s November 16 RTP rollout wording without claiming account-level activation. Native OUSD networks are unchanged.",
     "sourceId": null,
     "draft": false
+  },
+  {
+    "id": "ramp-stablecoin-accounts-ousd",
+    "date": "2026-11-12",
+    "modifiedAt": "2026-11-30",
+    "type": "ecosystem",
+    "title": "Ramp uses OUSD in its Stablecoin Accounts",
+    "description": "Open Standard describes OUSD as the underlying balance in Ramp Stablecoin Accounts. The case study is not documentation for a general OUSD developer API.",
+    "sourceId": "os-ramp-accounts",
+    "draft": false
+  },
+  {
+    "id": "ondo-usdy-ousd-tempo",
+    "date": "2026-11-23",
+    "modifiedAt": "2026-11-30",
+    "type": "ecosystem",
+    "title": "Ondo uses OUSD for USDY subscriptions and redemptions on Tempo",
+    "description": "Open Standard reports that OUSD is the default settlement asset for USDY minting and redemption on Tempo. USDY is a separate product for eligible investors outside the US. This does not establish a general-purpose OUSD route through Ondo.",
+    "sourceId": "os-ondo-usdy",
+    "draft": false
   }
 ]
