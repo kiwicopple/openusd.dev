@@ -901,5 +901,26 @@
     "title": "Open Standard: Ramp Stablecoin Accounts use OUSD",
     "publishedAt": "2026-11-12",
     "reviewedAt": "2026-11-30"
+  },
+  {
+    "id": "zerohash-ousd-release",
+    "url": "https://docs.zerohash.com/changelog/ousdeth-ousdsol-ousdtempo-and-ousdbase-now-available-across-trade-and-transact",
+    "title": "zerohash: OUSD Trade and Transact release notes",
+    "publishedAt": "2026-10-27",
+    "reviewedAt": "2026-12-07"
+  },
+  {
+    "id": "zerohash-production-assets",
+    "url": "https://docs.zerohash.com/docs/production-environment-assets",
+    "title": "zerohash: Production environment assets",
+    "publishedAt": null,
+    "reviewedAt": "2026-12-07"
+  },
+  {
+    "id": "zerohash-cert-assets",
+    "url": "https://docs.zerohash.com/docs/certification-environment-assets",
+    "title": "zerohash: Certification environment assets",
+    "publishedAt": null,
+    "reviewedAt": "2026-12-07"
   }
 ]

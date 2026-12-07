@@ -188,5 +188,15 @@
     "description": "Open Standard reports that OUSD is the default settlement asset for USDY minting and redemption on Tempo. USDY is a separate product for eligible investors outside the US. This does not establish a general-purpose OUSD route through Ondo.",
     "sourceId": "os-ondo-usdy",
     "draft": false
+  },
+  {
+    "id": "zerohash-ousd-trade-and-transact",
+    "date": "2026-10-27",
+    "modifiedAt": "2026-12-07",
+    "type": "ecosystem",
+    "title": "zerohash adds OUSD on four networks",
+    "description": "zerohash documents OUSD on Base, Ethereum, Solana and Tempo for payments, custody, funding and quoted trading. Its launch notes exclude New York.",
+    "sourceId": "zerohash-ousd-release",
+    "draft": false
   }
 ]

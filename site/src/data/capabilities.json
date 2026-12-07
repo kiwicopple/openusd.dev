@@ -838,5 +838,166 @@
     "environment": "production",
     "verification": "not_tested",
     "ousdSupport": "documented"
+  },
+  {
+    "id": "zerohash-ousd-custody",
+    "providerId": "zerohash",
+    "name": "Hold OUSD in custody",
+    "capability": "Custody and funding",
+    "assetScope": "Open USD",
+    "networks": [
+      "Base",
+      "Ethereum",
+      "Solana",
+      "Tempo"
+    ],
+    "networkNote": "Use the exact zerohash asset symbol for the intended network.",
+    "availability": "unknown",
+    "availabilityReason": "Listed in production and certification; account entitlements may vary.",
+    "summary": "Hold and fund supported OUSD balances.",
+    "accessRequirements": "zerohash onboarding and product permissions; OUSD is not enabled in New York per the release notes.",
+    "limitations": [
+      "Check the enabled feature and network for your account.",
+      "No live integration independently tested."
+    ],
+    "officialDocumentationUrl": "https://docs.zerohash.com/changelog/ousdeth-ousdsol-ousdtempo-and-ousdbase-now-available-across-trade-and-transact",
+    "evidence": "source-backed",
+    "evidenceArtifact": null,
+    "modifiedAt": "2026-12-07",
+    "reviewedAt": "2026-12-07",
+    "sources": [
+      {
+        "sourceId": "zerohash-ousd-release",
+        "claim": "The provider lists Custody and Fund for each OUSD asset."
+      }
+    ],
+    "tasks": [
+      "hold-funds",
+      "custody"
+    ],
+    "access": "onboarding_required",
+    "environment": "production",
+    "verification": "not_tested",
+    "ousdSupport": "documented"
+  },
+  {
+    "id": "zerohash-ousd-payins",
+    "providerId": "zerohash",
+    "name": "Receive OUSD deposits",
+    "capability": "Pay-ins",
+    "assetScope": "Open USD",
+    "networks": [
+      "Base",
+      "Ethereum",
+      "Solana",
+      "Tempo"
+    ],
+    "networkNote": "Use the exact zerohash asset symbol for the intended network.",
+    "availability": "unknown",
+    "availabilityReason": "Listed in production and certification; account entitlements may vary.",
+    "summary": "Create a digital-asset deposit address for the chosen OUSD network.",
+    "accessRequirements": "zerohash onboarding and product permissions; OUSD is not enabled in New York per the release notes.",
+    "limitations": [
+      "A deposit route is not evidence of packaged checkout or universal availability.",
+      "No live integration independently tested."
+    ],
+    "officialDocumentationUrl": "https://docs.zerohash.com/changelog/ousdeth-ousdsol-ousdtempo-and-ousdbase-now-available-across-trade-and-transact",
+    "evidence": "source-backed",
+    "evidenceArtifact": null,
+    "modifiedAt": "2026-12-07",
+    "reviewedAt": "2026-12-07",
+    "sources": [
+      {
+        "sourceId": "zerohash-ousd-release",
+        "claim": "The release note lists Payments and the deposit-address endpoint for the four OUSD assets."
+      }
+    ],
+    "tasks": [
+      "accept-payments"
+    ],
+    "access": "onboarding_required",
+    "environment": "production",
+    "verification": "not_tested",
+    "ousdSupport": "documented"
+  },
+  {
+    "id": "zerohash-ousd-payouts",
+    "providerId": "zerohash",
+    "name": "Withdraw OUSD",
+    "capability": "Withdrawals and convert-withdraw",
+    "assetScope": "Open USD",
+    "networks": [
+      "Base",
+      "Ethereum",
+      "Solana",
+      "Tempo"
+    ],
+    "networkNote": "Use the exact zerohash asset symbol for the intended network.",
+    "availability": "unknown",
+    "availabilityReason": "Listed in production and certification; account entitlements may vary.",
+    "summary": "Send OUSD using a supported withdrawal route.",
+    "accessRequirements": "zerohash onboarding and product permissions; OUSD is not enabled in New York per the release notes.",
+    "limitations": [
+      "Confirm the exact source and destination before relying on a route.",
+      "No live integration independently tested."
+    ],
+    "officialDocumentationUrl": "https://docs.zerohash.com/changelog/ousdeth-ousdsol-ousdtempo-and-ousdbase-now-available-across-trade-and-transact",
+    "evidence": "source-backed",
+    "evidenceArtifact": null,
+    "modifiedAt": "2026-12-07",
+    "reviewedAt": "2026-12-07",
+    "sources": [
+      {
+        "sourceId": "zerohash-ousd-release",
+        "claim": "The release note lists the withdrawal and convert-withdraw endpoints for the four OUSD assets."
+      }
+    ],
+    "tasks": [
+      "send-payouts"
+    ],
+    "access": "onboarding_required",
+    "environment": "production",
+    "verification": "not_tested",
+    "ousdSupport": "documented"
+  },
+  {
+    "id": "zerohash-ousd-rfq",
+    "providerId": "zerohash",
+    "name": "Request a conversion quote",
+    "capability": "RFQ conversion",
+    "assetScope": "Open USD",
+    "networks": [
+      "Base",
+      "Ethereum",
+      "Solana",
+      "Tempo"
+    ],
+    "networkNote": "Use the exact zerohash asset symbol for the intended network.",
+    "availability": "unknown",
+    "availabilityReason": "Listed in production and certification; account entitlements may vary.",
+    "summary": "Request a quote for a documented network-specific OUSD asset.",
+    "accessRequirements": "zerohash onboarding and product permissions; OUSD is not enabled in New York per the release notes.",
+    "limitations": [
+      "Quoted conversion is not direct minting or redemption.",
+      "No live integration independently tested."
+    ],
+    "officialDocumentationUrl": "https://docs.zerohash.com/changelog/ousdeth-ousdsol-ousdtempo-and-ousdbase-now-available-across-trade-and-transact",
+    "evidence": "source-backed",
+    "evidenceArtifact": null,
+    "modifiedAt": "2026-12-07",
+    "reviewedAt": "2026-12-07",
+    "sources": [
+      {
+        "sourceId": "zerohash-ousd-release",
+        "claim": "The release note lists RFQ but not CLOB support."
+      }
+    ],
+    "tasks": [
+      "convert"
+    ],
+    "access": "onboarding_required",
+    "environment": "production",
+    "verification": "not_tested",
+    "ousdSupport": "documented"
   }
 ]

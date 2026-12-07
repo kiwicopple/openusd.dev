@@ -1,7 +1,7 @@
 ---
 title: "Managing OUSD custody"
 description: "Choose who controls OUSD transfers, check custodial access, and define withdrawal, recovery and reconciliation controls."
-modifiedAt: '2026-10-12'
+modifiedAt: '2026-12-07'
 reviewedAt: '2026-10-11'
 draft: false
 sources:
@@ -65,7 +65,7 @@ Keep credentials and signing material out of browser code and ordinary logs. Use
 
 The [provider directory](/ecosystem/) and activity sections below link to the official product documentation behind each route. These general workflows are application-design guidance; provider-specific steps, eligibility and asset limits are in those profiles.
 
-Documentation reviewed October 11, 2026. Modified October 12, 2026. No live integration independently tested.
+Documentation reviewed October 11, 2026. Modified December 7, 2026. No live integration independently tested.
 
 ## Available providers
 
@@ -75,4 +75,5 @@ Documentation reviewed October 11, 2026. Modified October 12, 2026. No live inte
 - [Privy](/providers/privy/#custody-ousd): Bridge is the custodian for Privy custodial wallets; Privy configures who may request actions.
 - [Stripe](/providers/stripe/#custody-ousd): Bridge custodies OUSD held in Stripe Treasury financial accounts.
 - [Visa](/providers/visa/#custody-ousd): Visa supplies key-management technology for Wallet-as-a-Service; the client remains its own custodian.
+- [zerohash](/providers/zerohash/#custody-ousd): zerohash documents custody for the four supported OUSD assets in production and certification.
 <!-- task-providers:end -->
