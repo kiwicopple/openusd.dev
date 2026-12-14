@@ -922,5 +922,19 @@
     "title": "zerohash: Certification environment assets",
     "publishedAt": null,
     "reviewedAt": "2026-12-07"
+  },
+  {
+    "id": "aave-sentora-ousd-launch",
+    "url": "https://aave.com/blog/sentora-aave-launch",
+    "title": "Aave Labs: Sentora launches curated markets on Aave V4",
+    "publishedAt": "2026-10-22",
+    "reviewedAt": "2026-12-14"
+  },
+  {
+    "id": "aave-ethereum-ousd-risk-review",
+    "url": "https://governance.aave.com/t/openusd-ousd-on-aave-ethereum-assessments/26722",
+    "title": "LlamaRisk: Open USD assessments for Aave on Ethereum",
+    "publishedAt": "2026-12-10",
+    "reviewedAt": "2026-12-14"
   }
 ]
