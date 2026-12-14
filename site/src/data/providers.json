@@ -1228,5 +1228,140 @@
         }
       ]
     }
+  },
+  {
+    "id": "zerohash",
+    "name": "zerohash",
+    "kind": "Onchain infrastructure",
+    "description": "OUSD payments, custody and quoted conversion on Base, Ethereum, Solana and Tempo.",
+    "detail": true,
+    "modifiedAt": "2026-12-07",
+    "reviewedAt": "2026-12-07",
+    "profile": {
+      "title": "zerohash OUSD integration",
+      "introduction": {
+        "text": "zerohash documents OUSD deposits, withdrawals, custody and quoted conversion across Base, Ethereum, Solana and Tempo.",
+        "sourceIds": [
+          "zerohash-ousd-release"
+        ]
+      },
+      "sections": [
+        {
+          "id": "access-and-networks",
+          "heading": "Access and networks",
+          "paragraphs": [
+            {
+              "text": "Choose the asset symbol for the network you intend to use: `OUSD.BASE` (Base), `OUSD.ETH` (Ethereum), `OUSD.SOL` (Solana), or `OUSD.TEMPO` (Tempo). These are provider symbols, not onchain addresses.",
+              "sourceIds": [
+                "zerohash-ousd-release",
+                "zerohash-production-assets"
+              ]
+            },
+            {
+              "text": "The release notes list all four in production and certification, and say they are not enabled in New York. Confirm your account and product permissions before building a live flow.",
+              "sourceIds": [
+                "zerohash-ousd-release",
+                "zerohash-cert-assets"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hold-ousd",
+          "heading": "Holding OUSD",
+          "paragraphs": [
+            {
+              "text": "zerohash lists custody and account funding for all four network-specific OUSD assets.",
+              "sourceIds": [
+                "zerohash-ousd-release",
+                "zerohash-production-assets"
+              ]
+            },
+            {
+              "text": "Keep both the asset symbol and network in your balance records so balances on different networks are not treated as interchangeable.",
+              "sourceIds": [
+                "zerohash-ousd-release"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "send-payouts",
+          "heading": "Sending payouts from OUSD",
+          "paragraphs": [
+            {
+              "text": "zerohash lists OUSD withdrawals and convert-withdraw on Base, Ethereum, Solana and Tempo.",
+              "sourceIds": [
+                "zerohash-ousd-release"
+              ]
+            },
+            {
+              "text": "Confirm the recipient’s network, destination asset, account permissions, fees and limits before submitting. Convert-withdraw is a separate quoted flow, not an ordinary withdrawal.",
+              "sourceIds": [
+                "zerohash-ousd-release"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "convert-ousd",
+          "heading": "Converting OUSD",
+          "paragraphs": [
+            {
+              "text": "zerohash lists OUSD request-for-quote (RFQ) trading on all four networks, not central-limit order book trading.",
+              "sourceIds": [
+                "zerohash-ousd-release"
+              ]
+            },
+            {
+              "text": "Use the network-specific symbol when requesting a quote, then verify the pair and current terms before execution. This is a conversion route, not direct minting or redemption with the issuer.",
+              "sourceIds": [
+                "zerohash-ousd-release"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "custody-ousd",
+          "heading": "Managing OUSD custody",
+          "paragraphs": [
+            {
+              "text": "zerohash documents custody for the four supported OUSD assets in production and certification.",
+              "sourceIds": [
+                "zerohash-ousd-release",
+                "zerohash-production-assets",
+                "zerohash-cert-assets"
+              ]
+            },
+            {
+              "text": "Check the production asset reference and your account permissions before relying on custody, deposits, or withdrawals for a particular asset.",
+              "sourceIds": [
+                "zerohash-ousd-release",
+                "zerohash-production-assets"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "accept-payments",
+          "heading": "Accepting OUSD payments",
+          "paragraphs": [
+            {
+              "text": "zerohash lists OUSD pay-ins and a digital-asset deposit-address endpoint for the four supported assets.",
+              "sourceIds": [
+                "zerohash-ousd-release"
+              ]
+            },
+            {
+              "text": "Generate a deposit address for the intended asset symbol and verify the network before showing it. This documents a deposit flow, not universal checkout eligibility.",
+              "sourceIds": [
+                "zerohash-ousd-release",
+                "zerohash-production-assets"
+              ]
+            }
+          ]
+        }
+      ]
+    }
   }
 ]

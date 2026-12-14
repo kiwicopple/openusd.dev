@@ -1,7 +1,7 @@
 ---
 title: "Sending payouts from OUSD"
 description: "Choose what a recipient receives when paying from OUSD: fiat, USDC, or an explicitly supported OUSD transfer."
-modifiedAt: '2026-11-09'
+modifiedAt: '2026-12-07'
 reviewedAt: '2026-10-11'
 draft: false
 sources:
@@ -58,7 +58,7 @@ Use [payment events, retries and reconciliation](/guides/integration-architectur
 
 The [provider directory](/ecosystem/) and activity sections below link to the official product documentation behind each route. These general workflows are application-design guidance; provider-specific steps, eligibility and asset limits are in those profiles.
 
-Documentation reviewed October 11, 2026. Modified November 9, 2026. No live integration independently tested.
+Documentation reviewed October 11, 2026. Modified December 7, 2026. No live integration independently tested.
 
 ## Available providers
 
@@ -69,4 +69,5 @@ Documentation reviewed October 11, 2026. Modified November 9, 2026. No live inte
 - [Privy](/providers/privy/#send-payouts): Privy documents custodial OUSD transfers, including an OUSD-on-Tempo example. This is a wallet-to-wallet transfer, not a bank-payout API.
 - [Stripe](/providers/stripe/#send-payouts): What reaches the recipient? Treasury can fund payouts from OUSD, but the documented external assets are supported fiat, USDC or USDC.e. Native OUSD recipient delivery is not established by this product guide.
 - [Visa](/providers/visa/#send-payouts): VSP supports OUSD transfers; the wallet arrangement determines where they are executed.
+- [zerohash](/providers/zerohash/#send-payouts): zerohash lists OUSD withdrawals and convert-withdraw on Base, Ethereum, Solana and Tempo.
 <!-- task-providers:end -->

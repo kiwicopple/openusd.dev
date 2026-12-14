@@ -188,5 +188,35 @@
     "description": "Open Standard reports that OUSD is the default settlement asset for USDY minting and redemption on Tempo. USDY is a separate product for eligible investors outside the US. This does not establish a general-purpose OUSD route through Ondo.",
     "sourceId": "os-ondo-usdy",
     "draft": false
+  },
+  {
+    "id": "zerohash-ousd-trade-and-transact",
+    "date": "2026-10-27",
+    "modifiedAt": "2026-12-07",
+    "type": "ecosystem",
+    "title": "zerohash adds OUSD on four networks",
+    "description": "zerohash documents OUSD on Base, Ethereum, Solana and Tempo for payments, custody, funding and quoted trading. Its launch notes exclude New York.",
+    "sourceId": "zerohash-ousd-release",
+    "draft": false
+  },
+  {
+    "id": "sentora-aave-v4-ousd-ethereum",
+    "date": "2026-10-22",
+    "modifiedAt": "2026-12-14",
+    "type": "ecosystem",
+    "title": "Sentora adds OUSD borrowing markets on Aave V4 on Ethereum",
+    "description": "Aave Labs documents OUSD borrowing in Sentora’s OUSD Yield and Bluechip markets on Ethereum. These are externally curated markets, not Aave’s Core markets or a payment or redemption route.",
+    "sourceId": "aave-sentora-ousd-launch",
+    "draft": false
+  },
+  {
+    "id": "aave-ethereum-ousd-core-assessment",
+    "date": "2026-12-10",
+    "modifiedAt": "2026-12-14",
+    "type": "ecosystem",
+    "title": "Aave Ethereum Core onboarding for OUSD remains under review",
+    "description": "LlamaRisk conditionally supports borrow-only onboarding to Aave’s Ethereum V3 Core Instance and V4 Core Hub. This is a risk assessment, not approval or execution; it is separate from the live Sentora-curated markets.",
+    "sourceId": "aave-ethereum-ousd-risk-review",
+    "draft": false
   }
 ]

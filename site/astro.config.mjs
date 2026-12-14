@@ -55,7 +55,7 @@ export default defineConfig({
         { label: 'Providers', collapsed: true, items: [
           { label: 'Bridge', link: '/providers/bridge/' }, { label: 'BVNK', link: '/providers/bvnk/' }, { label: 'Coinbase', link: '/providers/coinbase/' },
           { label: 'Mastercard', link: '/providers/mastercard/' }, { label: 'Privy', link: '/providers/privy/' },
-          { label: 'Stripe', link: '/providers/stripe/' }, { label: 'Visa', link: '/providers/visa/' },
+          { label: 'Stripe', link: '/providers/stripe/' }, { label: 'Visa', link: '/providers/visa/' }, { label: 'zerohash', link: '/providers/zerohash/' },
         ] },
         { label: 'Networks', collapsed: true, items: [
           { label: 'Networks and contracts', link: '/networks/' },
