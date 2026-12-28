@@ -133,21 +133,25 @@
     "accessRequirements": "Complete applicable Bridge onboarding; confirm account eligibility and the specific OUSD operation and route.",
     "limitations": [
       "Token launch is not proof that every API operation is available to every account.",
-      "Bridge National Trust Bank is not yet operational and does not currently issue OUSD."
+      "Bridge National Trust Bank received final OCC approval on December 21, 2026. Open Standard announced a planned issuer migration; Bridge Building Inc. remains the current issuer pending confirmation of completion."
     ],
     "officialDocumentationUrl": "https://apidocs.bridge.xyz/overview",
     "evidence": "source-backed",
     "evidenceArtifact": null,
-    "modifiedAt": "2026-10-11",
+    "modifiedAt": "2026-12-28",
     "reviewedAt": "2026-10-11",
     "sources": [
       {
         "sourceId": "bridge-live",
-        "claim": "Bridge identifies Bridge Building Inc. as the current OUSD issuer and describes direct access for Open Standard network partners; Bridge National Trust Bank is not yet operational."
+        "claim": "Bridge identifies Bridge Building Inc. as the OUSD issuer at launch and describes direct access for Open Standard network partners."
       },
       {
         "sourceId": "bridge-ousd",
         "claim": "Bridge documents its OUSD issuer role, supported native networks and geographic restrictions."
+      },
+      {
+        "sourceId": "os-bntb-transition",
+        "claim": "Open Standard reports that the bank received final approval and plans to migrate issuance in the coming weeks; the current issuer remains Bridge Building Inc. until migration."
       }
     ],
     "tasks": [
@@ -832,6 +836,167 @@
       "send-payouts",
       "mint-redeem",
       "create-wallets",
+      "convert"
+    ],
+    "access": "onboarding_required",
+    "environment": "production",
+    "verification": "not_tested",
+    "ousdSupport": "documented"
+  },
+  {
+    "id": "zerohash-ousd-custody",
+    "providerId": "zerohash",
+    "name": "Hold OUSD in custody",
+    "capability": "Custody and funding",
+    "assetScope": "Open USD",
+    "networks": [
+      "Base",
+      "Ethereum",
+      "Solana",
+      "Tempo"
+    ],
+    "networkNote": "Use the exact zerohash asset symbol for the intended network.",
+    "availability": "unknown",
+    "availabilityReason": "Listed in production and certification; account entitlements may vary.",
+    "summary": "Hold and fund supported OUSD balances.",
+    "accessRequirements": "zerohash onboarding and product permissions; OUSD is not enabled in New York per the release notes.",
+    "limitations": [
+      "Check the enabled feature and network for your account.",
+      "No live integration independently tested."
+    ],
+    "officialDocumentationUrl": "https://docs.zerohash.com/changelog/ousdeth-ousdsol-ousdtempo-and-ousdbase-now-available-across-trade-and-transact",
+    "evidence": "source-backed",
+    "evidenceArtifact": null,
+    "modifiedAt": "2026-12-07",
+    "reviewedAt": "2026-12-07",
+    "sources": [
+      {
+        "sourceId": "zerohash-ousd-release",
+        "claim": "The provider lists Custody and Fund for each OUSD asset."
+      }
+    ],
+    "tasks": [
+      "hold-funds",
+      "custody"
+    ],
+    "access": "onboarding_required",
+    "environment": "production",
+    "verification": "not_tested",
+    "ousdSupport": "documented"
+  },
+  {
+    "id": "zerohash-ousd-payins",
+    "providerId": "zerohash",
+    "name": "Receive OUSD deposits",
+    "capability": "Pay-ins",
+    "assetScope": "Open USD",
+    "networks": [
+      "Base",
+      "Ethereum",
+      "Solana",
+      "Tempo"
+    ],
+    "networkNote": "Use the exact zerohash asset symbol for the intended network.",
+    "availability": "unknown",
+    "availabilityReason": "Listed in production and certification; account entitlements may vary.",
+    "summary": "Create a digital-asset deposit address for the chosen OUSD network.",
+    "accessRequirements": "zerohash onboarding and product permissions; OUSD is not enabled in New York per the release notes.",
+    "limitations": [
+      "A deposit route is not evidence of packaged checkout or universal availability.",
+      "No live integration independently tested."
+    ],
+    "officialDocumentationUrl": "https://docs.zerohash.com/changelog/ousdeth-ousdsol-ousdtempo-and-ousdbase-now-available-across-trade-and-transact",
+    "evidence": "source-backed",
+    "evidenceArtifact": null,
+    "modifiedAt": "2026-12-07",
+    "reviewedAt": "2026-12-07",
+    "sources": [
+      {
+        "sourceId": "zerohash-ousd-release",
+        "claim": "The release note lists Payments and the deposit-address endpoint for the four OUSD assets."
+      }
+    ],
+    "tasks": [
+      "accept-payments"
+    ],
+    "access": "onboarding_required",
+    "environment": "production",
+    "verification": "not_tested",
+    "ousdSupport": "documented"
+  },
+  {
+    "id": "zerohash-ousd-payouts",
+    "providerId": "zerohash",
+    "name": "Withdraw OUSD",
+    "capability": "Withdrawals and convert-withdraw",
+    "assetScope": "Open USD",
+    "networks": [
+      "Base",
+      "Ethereum",
+      "Solana",
+      "Tempo"
+    ],
+    "networkNote": "Use the exact zerohash asset symbol for the intended network.",
+    "availability": "unknown",
+    "availabilityReason": "Listed in production and certification; account entitlements may vary.",
+    "summary": "Send OUSD using a supported withdrawal route.",
+    "accessRequirements": "zerohash onboarding and product permissions; OUSD is not enabled in New York per the release notes.",
+    "limitations": [
+      "Confirm the exact source and destination before relying on a route.",
+      "No live integration independently tested."
+    ],
+    "officialDocumentationUrl": "https://docs.zerohash.com/changelog/ousdeth-ousdsol-ousdtempo-and-ousdbase-now-available-across-trade-and-transact",
+    "evidence": "source-backed",
+    "evidenceArtifact": null,
+    "modifiedAt": "2026-12-07",
+    "reviewedAt": "2026-12-07",
+    "sources": [
+      {
+        "sourceId": "zerohash-ousd-release",
+        "claim": "The release note lists the withdrawal and convert-withdraw endpoints for the four OUSD assets."
+      }
+    ],
+    "tasks": [
+      "send-payouts"
+    ],
+    "access": "onboarding_required",
+    "environment": "production",
+    "verification": "not_tested",
+    "ousdSupport": "documented"
+  },
+  {
+    "id": "zerohash-ousd-rfq",
+    "providerId": "zerohash",
+    "name": "Request a conversion quote",
+    "capability": "RFQ conversion",
+    "assetScope": "Open USD",
+    "networks": [
+      "Base",
+      "Ethereum",
+      "Solana",
+      "Tempo"
+    ],
+    "networkNote": "Use the exact zerohash asset symbol for the intended network.",
+    "availability": "unknown",
+    "availabilityReason": "Listed in production and certification; account entitlements may vary.",
+    "summary": "Request a quote for a documented network-specific OUSD asset.",
+    "accessRequirements": "zerohash onboarding and product permissions; OUSD is not enabled in New York per the release notes.",
+    "limitations": [
+      "Quoted conversion is not direct minting or redemption.",
+      "No live integration independently tested."
+    ],
+    "officialDocumentationUrl": "https://docs.zerohash.com/changelog/ousdeth-ousdsol-ousdtempo-and-ousdbase-now-available-across-trade-and-transact",
+    "evidence": "source-backed",
+    "evidenceArtifact": null,
+    "modifiedAt": "2026-12-07",
+    "reviewedAt": "2026-12-07",
+    "sources": [
+      {
+        "sourceId": "zerohash-ousd-release",
+        "claim": "The release note lists RFQ but not CLOB support."
+      }
+    ],
+    "tasks": [
       "convert"
     ],
     "access": "onboarding_required",

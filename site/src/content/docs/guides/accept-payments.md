@@ -1,7 +1,7 @@
 ---
 title: "Accepting OUSD payments"
 description: "Check OUSD checkout support, prepare the payment flow, and distinguish customer payment assets from merchant settlement."
-modifiedAt: '2026-10-12'
+modifiedAt: '2026-12-07'
 reviewedAt: '2026-10-12'
 draft: false
 sources:
@@ -55,10 +55,11 @@ Test the approved asset-specific flow as well as cancellation and delayed events
 
 The [provider directory](/ecosystem/) and activity sections below link to the official product documentation behind each route. These general workflows are application-design guidance; provider-specific steps, eligibility and asset limits are in those profiles.
 
-Documentation reviewed October 12, 2026. Modified October 12, 2026. No live integration independently tested.
+Documentation reviewed October 12, 2026. Modified December 7, 2026. No live integration independently tested.
 
 ## Available providers
 
 <!-- task-providers:start -->
 - [Stripe](/providers/stripe/#accept-payments): Can customers pay in OUSD? Stripe’s September 30, 2026 launch announcement explicitly includes OUSD payment acceptance, and its OUSD overview links to Payments. The detailed accepted-token table still names only USDC, USDP and USDG. This conflict remained unresolved on November 16, 2026; confirm the merchant, network and integration with Stripe before implementation.
+- [zerohash](/providers/zerohash/#accept-payments): zerohash lists OUSD pay-ins and a digital-asset deposit-address endpoint for the four supported assets.
 <!-- task-providers:end -->

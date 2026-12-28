@@ -2,7 +2,7 @@ import {test} from 'node:test';import assert from 'node:assert/strict';import fs
 import {providers,capabilities,networks,dataset,handbookTasks,source} from '../src/lib/registry';
 import {DatasetSchema,SupportSchema} from '../src/lib/schema';
 test('all provider profiles and task evidence derive from the exported registry',()=>{
- assert.equal(providers.length,7);
+ assert.equal(providers.length,8);
  assert.equal(handbookTasks.length,8);
  for(const p of providers){assert.equal(p.detail,true,p.id);assert.ok(p.profile,p.id);assert.ok(capabilities.some(c=>c.providerId===p.id));for(const statement of [p.profile!.introduction,...p.profile!.sections.flatMap(s=>s.paragraphs)])for(const id of statement.sourceIds)assert.ok(source(id));}
  for(const c of capabilities)assert.equal(SupportSchema.safeParse(c.ousdSupport).success,true,c.id);
@@ -60,6 +60,19 @@ test('profiles use native Starlight contents and site-wide pagination stays disa
 test('profile sidebar groups are alphabetical and preserve the network overview first',()=>{
  const config=fs.readFileSync('astro.config.mjs','utf8');
  const groupLabels=(name:string)=>[...config.split(`label: '${name}', collapsed: true, items: [`)[1].split('] }')[0].matchAll(/label: '([^']+)'/g)].map(m=>m[1]);
- assert.deepEqual(groupLabels('Providers'),['Bridge','BVNK','Coinbase','Mastercard','Privy','Stripe','Visa']);
+ assert.deepEqual(groupLabels('Providers'),['Bridge','BVNK','Coinbase','Mastercard','Privy','Stripe','Visa','zerohash']);
  assert.deepEqual(groupLabels('Networks'),['Networks and contracts','Base','Ethereum','Solana','Tempo']);
+});
+
+test('zerohash lists documented OUSD assets without claiming a new deployment or independent testing',()=>{
+ const p=providers.find(p=>p.id==='zerohash')!;
+ const c=capabilities.filter(c=>c.providerId===p.id);
+ assert.equal(c.length,4);
+ for(const record of c){
+  assert.deepEqual(record.networks,['Base','Ethereum','Solana','Tempo']);
+  assert.equal(record.verification,'not_tested');
+  assert.equal(record.ousdSupport,'documented');
+  assert.match(record.accessRequirements,/not enabled in New York/);
+  assert.ok(!record.tasks.includes('mint-redeem'));
+ }
 });

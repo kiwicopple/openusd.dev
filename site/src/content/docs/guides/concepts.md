@@ -1,10 +1,12 @@
 ---
 title: "Concepts"
 description: "Blockchain, networks, stablecoins, wallets, minting, reserves, and payment integration terms explained for OUSD beginners."
-modifiedAt: '2026-10-12'
+modifiedAt: '2026-12-28'
 reviewedAt: '2026-10-11'
 draft: false
 sources:
+  - id: os-bntb-transition
+    claim: Open Standard announced final OCC approval for Bridge National Trust Bank and a planned issuer migration; completion is not confirmed.
   - id: circle-cctp
     reviewedAt: '2026-10-11'
     claim: Circle documents CCTP burn-and-mint transfers of native USDC; this is an example, not an OUSD capability.
@@ -37,7 +39,7 @@ sources:
     claim: "Stablecoins target a reference value; fiat-backed tokens use reserves and issuer redemption."
   - id: bridge-live
     reviewedAt: '2026-10-11'
-    claim: "Bridge Building Inc. currently issues OUSD; the proposed national trust bank does not."
+    claim: "Bridge Building Inc. issued OUSD at launch."
   - id: aicpa-stablecoins
     reviewedAt: '2026-10-11'
     claim: "Reserve assurance concerns specified information and criteria; report scope and date matter."
@@ -146,7 +148,7 @@ A stablecoin is a digital token designed to track a reference value. A **peg** i
 
 The issuer is the organization responsible for creating a stablecoin and its issuance obligations. A wallet, exchange, or payment provider may give you access without being the issuer.
 
-**For OUSD:** the issuer is Bridge Building Inc. Open Standard created OUSD. Bridge's proposed national trust bank is a separate entity and does not currently issue it. [Bridge's September 30, 2026 announcement](https://withbridge.com/blog/ousd-is-live-issued-by-bridge).
+**For OUSD:** the issuer is Bridge Building Inc. Open Standard created OUSD. [Open Standard announced a planned transition to Bridge National Trust Bank](https://joinopenstandard.com/blog/BNTB) after the bank received final OCC approval on December 21. Migration completion has not been confirmed. [Bridge's September 30, 2026 announcement](https://withbridge.com/blog/ousd-is-live-issued-by-bridge).
 
 ### Reserves
 

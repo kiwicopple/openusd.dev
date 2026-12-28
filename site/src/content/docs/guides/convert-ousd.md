@@ -1,7 +1,7 @@
 ---
 title: "Converting OUSD"
 description: "Exchange supported assets into or out of OUSD, distinguish conversion from bridging, and migrate balances without losing payment records."
-modifiedAt: '2026-11-09'
+modifiedAt: '2026-12-07'
 reviewedAt: '2026-10-11'
 draft: false
 sources:
@@ -56,7 +56,7 @@ Provider migration guides define which route changes are actually required. Use 
 
 The [provider directory](/ecosystem/) and activity sections below link to the official product documentation behind each route. These general workflows are application-design guidance; provider-specific steps, eligibility and asset limits are in those profiles.
 
-Documentation reviewed October 11, 2026. Modified November 9, 2026. No live integration independently tested.
+Documentation reviewed October 11, 2026. Modified December 7, 2026. No live integration independently tested.
 
 ## Available providers
 
@@ -66,4 +66,5 @@ Documentation reviewed October 11, 2026. Modified November 9, 2026. No live inte
 - [Coinbase](/providers/coinbase/#convert-ousd): Coinbase documents a US exchange purchase flow; institutional 1:1 conversion is a separate listed path.
 - [Mastercard](/providers/mastercard/#convert-ousd): Open Standard lists Mastercard for buying, selling and swaps through API or portal access.
 - [Stripe](/providers/stripe/#convert-ousd): Which conversion is available? Treasury converts OUSD to or from supported fiat balances in the same eligible financial account. The Dashboard flow is documented; the general currency-conversion API is private preview.
+- [zerohash](/providers/zerohash/#convert-ousd): zerohash lists OUSD request-for-quote (RFQ) trading on all four networks, not central-limit order book trading.
 <!-- task-providers:end -->

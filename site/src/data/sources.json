@@ -53,7 +53,7 @@
     "url": "https://apidocs.bridge.xyz/get-started/introduction/what-we-support/payment-routes",
     "title": "Bridge: Supported blockchains and fiat rails",
     "publishedAt": null,
-    "reviewedAt": "2026-10-12"
+    "reviewedAt": "2026-12-28"
   },
   {
     "id": "bridge-overview",
@@ -64,10 +64,10 @@
   },
   {
     "id": "bridge-changelog",
-    "url": "https://apidocs.bridge.xyz/changelog/changelog",
-    "title": "Bridge: Developer changelog",
+    "url": "https://apidocs.bridge.xyz/changelog/product-updates",
+    "title": "Bridge: Product updates",
     "publishedAt": null,
-    "reviewedAt": "2026-11-16"
+    "reviewedAt": "2026-12-28"
   },
   {
     "id": "tempo-announcement",
@@ -901,5 +901,75 @@
     "title": "Open Standard: Ramp Stablecoin Accounts use OUSD",
     "publishedAt": "2026-11-12",
     "reviewedAt": "2026-11-30"
+  },
+  {
+    "id": "zerohash-ousd-release",
+    "url": "https://docs.zerohash.com/changelog/ousdeth-ousdsol-ousdtempo-and-ousdbase-now-available-across-trade-and-transact",
+    "title": "zerohash: OUSD Trade and Transact release notes",
+    "publishedAt": "2026-10-27",
+    "reviewedAt": "2026-12-07"
+  },
+  {
+    "id": "zerohash-production-assets",
+    "url": "https://docs.zerohash.com/docs/production-environment-assets",
+    "title": "zerohash: Production environment assets",
+    "publishedAt": null,
+    "reviewedAt": "2026-12-07"
+  },
+  {
+    "id": "zerohash-cert-assets",
+    "url": "https://docs.zerohash.com/docs/certification-environment-assets",
+    "title": "zerohash: Certification environment assets",
+    "publishedAt": null,
+    "reviewedAt": "2026-12-07"
+  },
+  {
+    "id": "aave-sentora-ousd-launch",
+    "url": "https://aave.com/blog/sentora-aave-launch",
+    "title": "Aave Labs: Sentora launches curated markets on Aave V4",
+    "publishedAt": "2026-10-22",
+    "reviewedAt": "2026-12-14"
+  },
+  {
+    "id": "aave-ethereum-ousd-risk-review",
+    "url": "https://governance.aave.com/t/openusd-ousd-on-aave-ethereum-assessments/26722",
+    "title": "LlamaRisk: Open USD assessments for Aave on Ethereum",
+    "publishedAt": "2026-12-10",
+    "reviewedAt": "2026-12-14"
+  },
+  {
+    "id": "os-bntb-transition",
+    "url": "https://joinopenstandard.com/blog/BNTB",
+    "title": "Open Standard: planned migration of OUSD issuance to Bridge National Trust Bank",
+    "publishedAt": "2026-12-21",
+    "reviewedAt": "2026-12-28"
+  },
+  {
+    "id": "bridge-bntb-final-approval",
+    "url": "https://www.bridge.xyz/blog/bridge-receives-occ-final-approval",
+    "title": "Bridge: final OCC approval for Bridge National Trust Bank",
+    "publishedAt": "2026-12-21",
+    "reviewedAt": "2026-12-28"
+  },
+  {
+    "id": "bridge-usd-integration",
+    "url": "https://apidocs.bridge.xyz/get-started/guides/move-money/usd-integration-guide",
+    "title": "Bridge: USD integration guide and instant payments",
+    "publishedAt": null,
+    "reviewedAt": "2026-12-28"
+  },
+  {
+    "id": "os-morpho-midnight",
+    "url": "https://joinopenstandard.com/customers/Morpho",
+    "title": "Open Standard: Morpho Midnight on Tempo",
+    "publishedAt": "2026-12-07",
+    "reviewedAt": "2026-12-28"
+  },
+  {
+    "id": "os-meow-ousd",
+    "url": "https://joinopenstandard.com/customers/meow",
+    "title": "Open Standard: Meow makes OUSD its default stablecoin",
+    "publishedAt": "2026-12-03",
+    "reviewedAt": "2026-12-28"
   }
 ]

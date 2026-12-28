@@ -30,9 +30,9 @@ test('shared filter URLs round-trip; retired query never filters or survives an 
  assert.deepEqual(directoryFiltersFromUrl(reset),f);
  for(const key of ['task','provider','access','network','includeUnknown'])assert.equal(reset.searchParams.has(key),false);
 });
-test('35 unique task/provider cards reuse exact profile descriptions and anchors',()=>{
- assert.equal(directoryActivities.length,35);
- assert.equal(new Set(directoryActivities.map(a=>a.id)).size,35);
+test('40 unique task/provider cards reuse exact profile descriptions and anchors',()=>{
+ assert.equal(directoryActivities.length,40);
+ assert.equal(new Set(directoryActivities.map(a=>a.id)).size,40);
  for(const a of directoryActivities){
   assert.equal(a.description,a.provider.profile?.sections.find(s=>s.id===a.task.slug)?.paragraphs[0].text);
   assert.equal(a.href,`/providers/${a.provider.id}/#${a.task.slug}`);
@@ -56,14 +56,14 @@ test('access and OUSD evidence remain separate, including mixed-product activiti
 });
 test('real directory supports combined filters, empty results, reset and explicit network limits',()=>{
  const matching=(filter:typeof f)=>directoryActivities.filter(a=>matchesDirectory({task:a.task.id,provider:a.provider.id,records:a.records},filter));
- assert.equal(matching(f).length,35);
- assert.equal(matching({...f,task:'send-payouts'}).length,6);
+ assert.equal(matching(f).length,40);
+ assert.equal(matching({...f,task:'send-payouts'}).length,7);
  assert.equal(matching({...f,provider:'stripe'}).length,6);
  assert.equal(matching({...f,provider:'visa',task:'issue-cards'}).length,0);
  assert.equal(matching({...f,provider:'stripe',task:'send-payouts',access:'restricted_beta'}).length,1);
  assert.equal(matching({...f,provider:'stripe',task:'send-payouts',network:'Tempo',includeUnknown:false}).length,0);
- assert.ok(matching({...f,network:'Base',includeUnknown:false}).every(a=>a.provider.id==='bridge'));
- assert.equal(matching({...f,network:'Tempo',includeUnknown:false}).length,9);
+ assert.ok(matching({...f,network:'Base',includeUnknown:false}).every(a=>['bridge','zerohash'].includes(a.provider.id)));
+ assert.equal(matching({...f,network:'Tempo',includeUnknown:false}).length,14);
 });
 test('published product IDs and network anchors stay stable',()=>{
  const ids=['visa-ousd-portal','visa-ousd-api','stripe-ousd-adoption','bridge-ousd-support','bridge-general-sandbox','tempo-native-ousd','solana-native-ousd','base-native-ousd','ethereum-native-ousd','stripe-ousd-management','coinbase-ousd-access','mastercard-ousd-access','privy-ousd-wallets'];
@@ -98,20 +98,20 @@ test('directory controller handles changes, reset focus, URL history and invalid
  const source=fs.readFileSync('src/components/EcosystemDirectory.astro','utf8').split('<script>')[1].split('</script>')[0].replace(/^import .*;$/m,'');
  const context={document,history,location,window:{addEventListener:(event:string,fn:()=>void)=>windowListeners.set(event,fn)},URL,matchesDirectory,directoryFiltersFromUrl,directoryFilterUrl,directoryFilterKeys};
  vm.runInNewContext(ts.transpileModule(source,{compilerOptions:{target:ts.ScriptTarget.ES2022,module:ts.ModuleKind.None}}).outputText,context);
- assert.equal(result.textContent,'Showing 1 of 35 activities');
+ assert.equal(result.textContent,'Showing 1 of 40 activities');
  assert.equal(elements.filter(e=>!e.hidden).length,1);
  controls.provider.value='visa';controls.task.value='issue-cards';listeners.get('change')!();
- assert.equal(result.textContent,'Showing 0 of 35 activities');assert.equal(empty.hidden,false);
+ assert.equal(result.textContent,'Showing 0 of 40 activities');assert.equal(empty.hidden,false);
  assert.equal(new URL(location.href).searchParams.has('q'),false);
- listeners.get('reset')!();assert.equal(focused,'task');assert.equal(result.textContent,'Showing 35 of 35 activities');assert.equal(empty.hidden,true);
+ listeners.get('reset')!();assert.equal(focused,'task');assert.equal(result.textContent,'Showing 40 of 40 activities');assert.equal(empty.hidden,true);
  assert.equal(new URL(location.href).search,'');
  location.href='https://openusd.dev/ecosystem/?task=send-payouts&provider=stripe&access=restricted_beta';windowListeners.get('popstate')!();
- assert.equal(controls.provider.value,'stripe');assert.equal(result.textContent,'Showing 1 of 35 activities');
+ assert.equal(controls.provider.value,'stripe');assert.equal(result.textContent,'Showing 1 of 40 activities');
  location.href='https://openusd.dev/ecosystem/?task=removed-task&provider=unknown-provider&network=unsupported-network';windowListeners.get('popstate')!();
- assert.equal(result.textContent,'Showing 35 of 35 activities');
+ assert.equal(result.textContent,'Showing 40 of 40 activities');
  location.href='https://openusd.dev/ecosystem/?task=create-wallets&provider=bridge#bridge-ousd-wallets';windowListeners.get('popstate')!();
  const legacy=anchors.find(a=>a.id==='bridge-ousd-wallets')!;
- assert.equal(result.textContent,'Showing 1 of 35 activities');assert.equal(legacy.parentElement.id,'bridge-create-wallets');assert.equal(legacy.parentElement.hidden,false);assert.equal(scrolled,'bridge-ousd-wallets');
+ assert.equal(result.textContent,'Showing 1 of 40 activities');assert.equal(legacy.parentElement.id,'bridge-create-wallets');assert.equal(legacy.parentElement.hidden,false);assert.equal(scrolled,'bridge-ousd-wallets');
  listeners.get('reset')!();assert.equal(legacy.parentElement.id,'bridge-hold-ousd');assert.equal(legacy.parentElement.hidden,false);
  assert.equal(new URL(location.href).hash,'#bridge-ousd-wallets');
  scrolled='';windowListeners.get('hashchange')!();assert.equal(scrolled,'bridge-ousd-wallets');

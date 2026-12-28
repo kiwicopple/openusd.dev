@@ -1,7 +1,7 @@
 ---
 title: "Holding OUSD"
 description: "Enable an OUSD business balance, choose a supported funding route, and distinguish stored OUSD from the asset transferred."
-modifiedAt: '2026-11-09'
+modifiedAt: '2026-12-07'
 reviewedAt: '2026-10-11'
 draft: false
 sources:
@@ -55,7 +55,7 @@ When funds leave, use [Sending payouts from OUSD](/guides/send-payouts/) to choo
 
 The [provider directory](/ecosystem/) and activity sections below link to the official product documentation behind each route. These general workflows are application-design guidance; provider-specific steps, eligibility and asset limits are in those profiles.
 
-Documentation reviewed October 11, 2026. Modified November 9, 2026. No live integration independently tested.
+Documentation reviewed October 11, 2026. Modified December 7, 2026. No live integration independently tested.
 
 ## Available providers
 
@@ -66,4 +66,5 @@ Documentation reviewed October 11, 2026. Modified November 9, 2026. No live inte
 - [Privy](/providers/privy/#hold-ousd): Privy can expose a Bridge-custodied OUSD wallet and its balance inside an application.
 - [Stripe](/providers/stripe/#hold-ousd): Can an account hold OUSD? An eligible Treasury financial account can store OUSD, with Bridge custody. It holds one stablecoin storage currency at a time.
 - [Visa](/providers/visa/#hold-ousd): VSP supports OUSD balances for selected institutional clients in beta.
+- [zerohash](/providers/zerohash/#hold-ousd): zerohash lists custody and account funding for all four network-specific OUSD assets.
 <!-- task-providers:end -->

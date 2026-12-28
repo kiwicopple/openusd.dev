@@ -24,7 +24,7 @@ test('every registry task relation has a canonical provider activity and recipro
   assert.match(text,/## Define the requirements/);
   assert.match(text,/## Build the /);
   const beforeProviders=text.split('---')[2].split('## Available providers')[0];
-  assert.ok(!/\b(?:Stripe|Bridge|Visa|Mastercard|Coinbase|Privy|BVNK)\b/.test(beforeProviders),`${t.slug}: provider recipe in general workflow`);
+  assert.ok(!/\b(?:Stripe|Bridge|Visa|Mastercard|Coinbase|Privy|BVNK|zerohash)\b/.test(beforeProviders),`${t.slug}: provider recipe in general workflow`);
   assert.ok(text.trim().endsWith('<!-- task-providers:end -->'),`${t.slug}: providers last`);
  }
 });
