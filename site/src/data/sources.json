@@ -53,7 +53,7 @@
     "url": "https://apidocs.bridge.xyz/get-started/introduction/what-we-support/payment-routes",
     "title": "Bridge: Supported blockchains and fiat rails",
     "publishedAt": null,
-    "reviewedAt": "2026-10-12"
+    "reviewedAt": "2026-12-28"
   },
   {
     "id": "bridge-overview",
@@ -64,10 +64,10 @@
   },
   {
     "id": "bridge-changelog",
-    "url": "https://apidocs.bridge.xyz/changelog/changelog",
-    "title": "Bridge: Developer changelog",
+    "url": "https://apidocs.bridge.xyz/changelog/product-updates",
+    "title": "Bridge: Product updates",
     "publishedAt": null,
-    "reviewedAt": "2026-11-16"
+    "reviewedAt": "2026-12-28"
   },
   {
     "id": "tempo-announcement",
@@ -936,5 +936,40 @@
     "title": "LlamaRisk: Open USD assessments for Aave on Ethereum",
     "publishedAt": "2026-12-10",
     "reviewedAt": "2026-12-14"
+  },
+  {
+    "id": "os-bntb-transition",
+    "url": "https://joinopenstandard.com/blog/BNTB",
+    "title": "Open Standard: planned migration of OUSD issuance to Bridge National Trust Bank",
+    "publishedAt": "2026-12-21",
+    "reviewedAt": "2026-12-28"
+  },
+  {
+    "id": "bridge-bntb-final-approval",
+    "url": "https://www.bridge.xyz/blog/bridge-receives-occ-final-approval",
+    "title": "Bridge: final OCC approval for Bridge National Trust Bank",
+    "publishedAt": "2026-12-21",
+    "reviewedAt": "2026-12-28"
+  },
+  {
+    "id": "bridge-usd-integration",
+    "url": "https://apidocs.bridge.xyz/get-started/guides/move-money/usd-integration-guide",
+    "title": "Bridge: USD integration guide and instant payments",
+    "publishedAt": null,
+    "reviewedAt": "2026-12-28"
+  },
+  {
+    "id": "os-morpho-midnight",
+    "url": "https://joinopenstandard.com/customers/Morpho",
+    "title": "Open Standard: Morpho Midnight on Tempo",
+    "publishedAt": "2026-12-07",
+    "reviewedAt": "2026-12-28"
+  },
+  {
+    "id": "os-meow-ousd",
+    "url": "https://joinopenstandard.com/customers/meow",
+    "title": "Open Standard: Meow makes OUSD its default stablecoin",
+    "publishedAt": "2026-12-03",
+    "reviewedAt": "2026-12-28"
   }
 ]

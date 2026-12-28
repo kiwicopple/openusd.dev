@@ -218,5 +218,45 @@
     "description": "LlamaRisk conditionally supports borrow-only onboarding to Aave’s Ethereum V3 Core Instance and V4 Core Hub. This is a risk assessment, not approval or execution; it is separate from the live Sentora-curated markets.",
     "sourceId": "aave-ethereum-ousd-risk-review",
     "draft": false
+  },
+  {
+    "id": "ousd-bntb-transition",
+    "date": "2026-12-21",
+    "modifiedAt": "2026-12-28",
+    "type": "ecosystem",
+    "title": "Open Standard announces planned OUSD issuer migration",
+    "description": "Open Standard reports that Bridge National Trust Bank has received final OCC approval and will take over issuance in the coming weeks. Bridge Building Inc. remains the current issuer pending confirmation of migration; Open Standard says no action is required for partners or holders.",
+    "sourceId": "os-bntb-transition",
+    "draft": false
+  },
+  {
+    "id": "bridge-instant-payment-offramps",
+    "date": "2026-12-11",
+    "modifiedAt": "2026-12-28",
+    "type": "ecosystem",
+    "title": "Bridge unifies FedNow and RTP requests for instant USD offramps",
+    "description": "Bridge documents instant_payment requests for transfers and liquidation addresses, with fednow retained as an alias. Offramps remain invitation-only; actual delivery rail is reported in payment_scheme.",
+    "sourceId": "bridge-changelog",
+    "draft": false
+  },
+  {
+    "id": "morpho-midnight-ousd-tempo",
+    "date": "2026-12-07",
+    "modifiedAt": "2026-12-28",
+    "type": "ecosystem",
+    "title": "Open Standard reports Morpho Midnight is live on Tempo",
+    "description": "The issuer initiative reports fixed-term OUSD lending and borrowing via the Morpho SDK. Lending returns are separate from OUSD itself; no payment, custody or direct redemption route is established.",
+    "sourceId": "os-morpho-midnight",
+    "draft": false
+  },
+  {
+    "id": "meow-default-ousd",
+    "date": "2026-12-03",
+    "modifiedAt": "2026-12-28",
+    "type": "ecosystem",
+    "title": "Meow adopts OUSD as its default stablecoin",
+    "description": "Open Standard reports that Meow uses OUSD as its default stablecoin balance and supports sending and receiving through its platform. The customer story is not a public OUSD-specific developer API specification.",
+    "sourceId": "os-meow-ousd",
+    "draft": false
   }
 ]

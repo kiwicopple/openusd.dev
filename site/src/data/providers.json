@@ -364,15 +364,17 @@
     "kind": "Payments infrastructure",
     "description": "OUSD issuance, custodial wallets and transfers; production access requires onboarding.",
     "detail": true,
-    "modifiedAt": "2026-11-16",
+    "modifiedAt": "2026-12-28",
     "reviewedAt": "2026-10-12",
     "profile": {
       "title": "Bridge OUSD integration",
       "introduction": {
-        "text": "Bridge builds stablecoin APIs for moving funds, creating custodial wallets and issuing tokens. Stripe acquired Bridge in February 2025. Bridge Building Inc. currently issues OUSD; the separate Bridge National Trust Bank remains in organization and is not the issuer.",
+        "text": "Bridge builds stablecoin APIs for moving funds, creating custodial wallets and issuing tokens. Stripe acquired Bridge in February 2025. Bridge Building Inc. currently issues OUSD; Bridge National Trust Bank received final OCC approval on December 21, 2026. Open Standard says issuance will move to the bank in the coming weeks, with no action required for holders or partners. Migration completion has not been confirmed.",
         "sourceIds": [
           "stripe-bridge-acquisition",
-          "bridge-live"
+          "bridge-live",
+          "os-bntb-transition",
+          "bridge-bntb-final-approval"
         ]
       },
       "sections": [
@@ -401,9 +403,10 @@
               ]
             },
             {
-              "text": "Bridge’s announced November 16, 2026 rollout means incoming RTP deposits may return rtp in Transfer source payment_received_rail, Virtual Account source payment_rail, and wallet activity/history. Accept that response value in parsers and webhooks. When creating transfers or configuring virtual accounts, keep using fednow; rtp is a response value, not a request rail. This rail change does not establish an additional OUSD route.",
+              "text": "Since the November 16, 2026 rollout, incoming instant USD deposits can report fednow or rtp in Transfer source payment_received_rail and Virtual Account source payment_rail. Accept both values in parsers and webhooks. The requested rail is not necessarily the actual rail; rtp is a response value, not a request rail. This does not establish an additional OUSD route.",
               "sourceIds": [
-                "bridge-changelog"
+                "bridge-changelog",
+                "bridge-usd-integration"
               ]
             }
           ]
@@ -449,6 +452,13 @@
               "sourceIds": [
                 "bridge-transfers",
                 "bridge-transfer-states"
+              ]
+            },
+            {
+              "text": "For eligible instant USD offramps, Bridge documents payment_rail instant_payment on transfers and liquidation addresses since December 11. The fednow request remains a compatible alias; rtp is not a request value. Confirm instant_payment appears in payment_rails.supported on the destination external account. Read the destination payment_scheme to distinguish the actual FedNow or RTP delivery. Instant offramps remain invitation-only; the sandbox only simulates fednow.",
+              "sourceIds": [
+                "bridge-changelog",
+                "bridge-usd-integration"
               ]
             },
             {

@@ -133,21 +133,25 @@
     "accessRequirements": "Complete applicable Bridge onboarding; confirm account eligibility and the specific OUSD operation and route.",
     "limitations": [
       "Token launch is not proof that every API operation is available to every account.",
-      "Bridge National Trust Bank is not yet operational and does not currently issue OUSD."
+      "Bridge National Trust Bank received final OCC approval on December 21, 2026. Open Standard announced a planned issuer migration; Bridge Building Inc. remains the current issuer pending confirmation of completion."
     ],
     "officialDocumentationUrl": "https://apidocs.bridge.xyz/overview",
     "evidence": "source-backed",
     "evidenceArtifact": null,
-    "modifiedAt": "2026-10-11",
+    "modifiedAt": "2026-12-28",
     "reviewedAt": "2026-10-11",
     "sources": [
       {
         "sourceId": "bridge-live",
-        "claim": "Bridge identifies Bridge Building Inc. as the current OUSD issuer and describes direct access for Open Standard network partners; Bridge National Trust Bank is not yet operational."
+        "claim": "Bridge identifies Bridge Building Inc. as the OUSD issuer at launch and describes direct access for Open Standard network partners."
       },
       {
         "sourceId": "bridge-ousd",
         "claim": "Bridge documents its OUSD issuer role, supported native networks and geographic restrictions."
+      },
+      {
+        "sourceId": "os-bntb-transition",
+        "claim": "Open Standard reports that the bank received final approval and plans to migrate issuance in the coming weeks; the current issuer remains Bridge Building Inc. until migration."
       }
     ],
     "tasks": [
